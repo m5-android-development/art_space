@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ArtSpace</string>
+
+    <string name="img_bird_title">A cool looking colorful bird.</string>
+    <string name="img_bird_photographer">Owen</string>
+    <string name="img_bird_year">(2017)</string>
+
+    <string name="img_goose_title">Magnificent goose walking.</string>
+    <string name="img_goose_photographer">Nieal</string>
+    <string name="img_goose_year">(2014)</string>
+
+    <string name="img_monkey_title">Sleepy monkey gazing while eating.</string>
+    <string name="img_monkey_photographer">Linoel</string>
+    <string name="img_monkey_year">(2020)</string>
+
+    <string name="img_owl_title">Cool owl staring wile sitting.</string>
+    <string name="img_owl_photographer">Owen</string>
+    <string name="img_owl_year">(2016)</string>
+
+    <string name="img_squirrel_title">A playful squirrel looking for nuts.</string>
+    <string name="img_squirrel_photographer">Walter</string>
+    <string name="img_squirrel_year">(2021)</string>
+</resources>
