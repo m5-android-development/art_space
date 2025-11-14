@@ -100,12 +100,12 @@ val artWorksArray = listOf(
         photographer = R.string.img_owl_photographer,
         year = R.string.img_owl_year,
     ),
-//    ArtWork(
-//        image = R.drawable.squirrel,
-//        title = R.string.img_squirrel_title,
-//        photographer = R.string.img_squirrel_photographer,
-//        year = R.string.img_squirrel_year,
-//    ),
+    ArtWork(
+        image = R.drawable.squirrel,
+        title = R.string.img_squirrel_title,
+        photographer = R.string.img_squirrel_photographer,
+        year = R.string.img_squirrel_year,
+    ),
 ).toTypedArray()
 
 @Composable
